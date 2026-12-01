@@ -1,0 +1,119 @@
+cff-version: 1.2.0
+message: If you use this software, please cite both the article and this code.
+type: software
+title: 'FIUSharkEcol: analysis code for ''Ecological roles and importance of sharks in the Anthropocene
+  Ocean'''
+doi: 10.5281/zenodo.10235359
+abstract: 'R and Python scripts and data behind the figures of Dedman et al. (2024, Science), ''Ecological
+  roles and importance of sharks in the Anthropocene Ocean'': historical changes in reef shark abundance,
+  counterfactual plots, Sankey and alluvial diagrams, and trait ridgeplots.'
+authors:
+- family-names: Dedman
+  given-names: Simon
+  orcid: https://orcid.org/0000-0002-9108-972X
+  affiliation: Florida International University
+repository-code: https://github.com/SimonDedman/FIUSharkEcol
+license: MIT
+keywords:
+- sharks
+- ecological roles
+- Anthropocene
+- historical ecology
+- R
+preferred-citation:
+  type: article
+  title: Ecological roles and importance of sharks in the Anthropocene Ocean
+  authors:
+  - family-names: Dedman
+    given-names: Simon
+    orcid: https://orcid.org/0000-0002-9108-972X
+  - family-names: Moxley
+    given-names: Jerry H.
+    orcid: https://orcid.org/0000-0001-5571-0403
+  - family-names: Papastamatiou
+    given-names: Yannis P.
+    orcid: https://orcid.org/0000-0002-6091-6841
+  - family-names: Braccini
+    given-names: Matias
+    orcid: https://orcid.org/0000-0003-4317-8186
+  - family-names: Caselle
+    given-names: Jennifer E.
+    orcid: https://orcid.org/0000-0002-1364-3123
+  - family-names: Chapman
+    given-names: Demian D.
+  - family-names: Cinner
+    given-names: Joshua Eli
+    orcid: https://orcid.org/0000-0003-2675-9317
+  - family-names: Dillon
+    given-names: Erin M.
+    orcid: https://orcid.org/0000-0003-0249-027X
+  - family-names: Dulvy
+    given-names: Nicholas K.
+    orcid: https://orcid.org/0000-0002-4295-9725
+  - family-names: Dunn
+    given-names: Ruth Elizabeth
+    orcid: https://orcid.org/0000-0003-0927-2734
+  - family-names: Espinoza
+    given-names: Mario
+    orcid: https://orcid.org/0000-0002-8355-2411
+  - family-names: Harborne
+    given-names: Alastair R.
+    orcid: https://orcid.org/0000-0002-6818-8615
+  - family-names: Harvey
+    given-names: Euan S.
+    orcid: https://orcid.org/0000-0002-9069-4581
+  - family-names: Heupel
+    given-names: Michelle R.
+    orcid: https://orcid.org/0000-0002-8245-7332
+  - family-names: Huveneers
+    given-names: Charlie
+    orcid: https://orcid.org/0000-0001-8937-1358
+  - family-names: Graham
+    given-names: Nicholas A. J.
+    orcid: https://orcid.org/0000-0002-0304-7467
+  - family-names: Ketchum
+    given-names: James T.
+    orcid: https://orcid.org/0000-0002-7340-4749
+  - family-names: Klinard
+    given-names: Natalie V.
+    orcid: https://orcid.org/0000-0001-7809-9360
+  - family-names: Kock
+    given-names: Alison A.
+    orcid: https://orcid.org/0000-0001-9981-1652
+  - family-names: Lowe
+    given-names: Christopher G.
+    orcid: https://orcid.org/0000-0001-9389-8208
+  - family-names: MacNeil
+    given-names: M. Aaron
+    orcid: https://orcid.org/0000-0001-8406-325X
+  - family-names: Madin
+    given-names: Elizabeth M. P.
+  - family-names: McCauley
+    given-names: Douglas J.
+    orcid: https://orcid.org/0000-0002-8100-653X
+  - family-names: Meekan
+    given-names: Mark G.
+    orcid: https://orcid.org/0000-0002-3067-9427
+  - family-names: Meier
+    given-names: Amelia C.
+    orcid: https://orcid.org/0000-0002-2793-4634
+  - family-names: Simpfendorfer
+    given-names: Colin A.
+    orcid: https://orcid.org/0000-0002-0295-2238
+  - family-names: Tinker
+    given-names: M. Tim
+    orcid: https://orcid.org/0000-0002-3314-839X
+  - family-names: Winton
+    given-names: Megan
+    orcid: https://orcid.org/0000-0003-2628-7022
+  - family-names: Wirsing
+    given-names: Aaron J.
+  - family-names: Heithaus
+    given-names: Michael R.
+    orcid: https://orcid.org/0000-0002-3219-1003
+  journal: Science
+  volume: 385
+  issue: 6708
+  start: adl2362
+  year: 2024
+  doi: 10.1126/science.adl2362

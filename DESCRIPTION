@@ -2,7 +2,9 @@ Package: FIUSharkEcol
 Title: Shark Ecology at FIU
 Version: 0.0.1
 Authors@R: person("Simon", "Dedman", email = "simondedman@gmail.com", role = c("aut", "cre"))
-Description: TO BE FILLED.
+Description: R and Python scripts and data behind the figures of Dedman et al.
+    (2024, Science), 'Ecological roles and importance of sharks in the
+    Anthropocene Ocean'.
 Depends:
     R (>= 4.1.1)
 License: MIT + file LICENSE
